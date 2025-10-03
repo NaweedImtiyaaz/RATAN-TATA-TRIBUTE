@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'sad';
+    src: url(Trajan\ Pro\ Regular.ttf);
+}
+
+@font-face {
+    font-family: 'boo';
+    src: url(CreatoDisplay-Light.otf);
+}
+
+@font-face {
+    font-family: 'booi';
+    src: url(CreatoDisplay-Bold.otf);
+}
+
+@font-face {
+    font-family: 'bri';
+    src: url(CreatoDisplay-ExtraBold.otf);
+}
+
+.bio{
+    font-family: 'booi';
+}
+
+html{
+    background-image: url(16172.jpg);
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-position: top center;   
+    background-size: cover;
+}
+
+img{
+    height: 450px;
+    border-radius: 50%;
+    padding-right: 20%;
+    margin-left: 30%;
+}
+
+.name{
+    font-family:'sad';
+    padding-left: 60px;
+    text-shadow: 50px;
+}
+
+.date{
+    padding-right: 60px;
+}
+
+div{
+    display:flex ;
+    justify-content: space-between;
+}
+
+.boo{
+    font-family: 'boo';
+}
+
+h3{
+    font-family: 'booi';
+}
+
+.o{
+    font-family: 'boo';
+}
+
+.ach{
+    font-family: 'bri';
+}
+
+.wik{
+    font-family: 'bri';
+}
